@@ -1,1 +1,1 @@
-Welcome to the Universe-Viewer wiki!
+Welcome to the Universe Viewer Release wiki!
